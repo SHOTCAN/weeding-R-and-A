@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rofi & Arsya | Wedding Invitation</title>
+    <meta name="description" content="Undangan Pernikahan Rofi & Arsya - 14 Februari 2026">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Pinyon+Script&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Boxicons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Snowfall/Petals Effect -->
+    <div class="petals" id="petals"></div>
+
+    <!-- Cover Section -->
+    <section class="cover" id="cover">
+        <div class="cover-overlay"></div>
+        <div class="cover-content">
+            <p class="cover-label">The Wedding Of</p>
+            <h1 class="cover-names">Rofi & Arsya</h1>
+            <div class="cover-divider">
+                <span>♥</span>
+            </div>
+            <p class="cover-date">14 . 02 . 2026</p>
+            <div class="cover-to">
+                <p>Dear</p>
+                <p class="guest-name">Special Guest</p>
+            </div>
+            <button class="btn-open" id="btn-open">
+                <i class='bx bx-envelope-open'></i>
+                Open Invitation
+            </button>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content" id="main-content">
+
+        <!-- Hero Section -->
+        <section class="section hero" id="home">
+            <div class="hero-photo" data-aos="zoom-in">
+                <img src="assets/images/couple-cover.png" alt="Rofi & Arsya">
+            </div>
+            <h2 class="hero-names" data-aos="fade-up">Rofi & Arsya</h2>
+            <p class="hero-quote" data-aos="fade-up" data-aos-delay="100">
+                "Two souls, one heart, forever intertwined in love's embrace"
+            </p>
+
+            <!-- Countdown -->
+            <div class="countdown" data-aos="fade-up" data-aos-delay="200">
+                <div class="countdown-item">
+                    <span class="countdown-number" id="days">00</span>
+                    <span class="countdown-label">Days</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="hours">00</span>
+                    <span class="countdown-label">Hours</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="minutes">00</span>
+                    <span class="countdown-label">Mins</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="seconds">00</span>
+                    <span class="countdown-label">Secs</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Couple Section -->
+        <section class="section couple" id="couple">
+            <h2 class="section-title" data-aos="fade-up">The Happy Couple</h2>
+            <div class="section-ornament" data-aos="fade-up"></div>
+
+            <div class="couple-container">
+                <!-- Rofi -->
+                <div class="couple-card" data-aos="fade-right">
+                    <div class="couple-photo">
+                        <img src="assets/images/rofi.png" alt="Rofi">
+                    </div>
+                    <h3 class="couple-name">Rofi</h3>
+                    <p class="couple-fullname">Muhammad Rofi Maulana</p>
+                    <p class="couple-parent">Putra dari<br>Bapak Ahmad Hidayat &<br>Ibu Siti Aminah</p>
+                    <a href="https://instagram.com" class="couple-ig">
+                        <i class='bx bxl-instagram'></i> @rofi
+                    </a>
+                </div>
+
+                <div class="couple-divider" data-aos="zoom-in">
+                    <span class="heart-icon">♥</span>
+                </div>
+
+                <!-- Arsya -->
+                <div class="couple-card" data-aos="fade-left">
+                    <div class="couple-photo">
+                        <img src="assets/images/arsya.png" alt="Arsya">
+                    </div>
+                    <h3 class="couple-name">Arsya</h3>
+                    <p class="couple-fullname">Arsya Dwi Pratama</p>
+                    <p class="couple-parent">Putra dari<br>Bapak Bambang Suryanto &<br>Ibu Dewi Lestari</p>
+                    <a href="https://instagram.com" class="couple-ig">
+                        <i class='bx bxl-instagram'></i> @arsya
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Event Section -->
+        <section class="section event" id="event">
+            <h2 class="section-title" data-aos="fade-up">Save The Date</h2>
+            <div class="section-ornament" data-aos="fade-up"></div>
+
+            <div class="event-container">
+                <!-- Akad -->
+                <div class="event-card" data-aos="fade-up">
+                    <div class="event-icon">
+                        <i class='bx bx-heart-circle'></i>
+                    </div>
+                    <h3 class="event-name">Holy Matrimony</h3>
+                    <div class="event-detail">
+                        <p class="event-date">Saturday, 14 February 2026</p>
+                        <p class="event-time">09:00 - 10:00 WIB</p>
+                    </div>
+                    <div class="event-location">
+                        <i class='bx bx-map'></i>
+                        <p>Grand Ballroom Hotel</p>
+                        <p class="event-address">Jl. Sudirman No. 123, Jakarta</p>
+                    </div>
+                    <a href="https://maps.google.com" target="_blank" class="btn-map">
+                        <i class='bx bx-navigation'></i> View Location
+                    </a>
+                </div>
+
+                <!-- Resepsi -->
+                <div class="event-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="event-icon">
+                        <i class='bx bx-party'></i>
+                    </div>
+                    <h3 class="event-name">Wedding Reception</h3>
+                    <div class="event-detail">
+                        <p class="event-date">Saturday, 14 February 2026</p>
+                        <p class="event-time">11:00 - 15:00 WIB</p>
+                    </div>
+                    <div class="event-location">
+                        <i class='bx bx-map'></i>
+                        <p>Grand Ballroom Hotel</p>
+                        <p class="event-address">Jl. Sudirman No. 123, Jakarta</p>
+                    </div>
+                    <a href="https://maps.google.com" target="_blank" class="btn-map">
+                        <i class='bx bx-navigation'></i> View Location
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section class="section gallery" id="gallery">
+            <h2 class="section-title" data-aos="fade-up">Our Gallery</h2>
+            <div class="section-ornament" data-aos="fade-up"></div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item" data-aos="zoom-in">
+                    <img src="assets/images/couple-cover.png" alt="Gallery 1">
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="assets/images/gallery-1.png" alt="Gallery 2">
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="assets/images/rofi.png" alt="Gallery 3">
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="assets/images/arsya.png" alt="Gallery 4">
+                </div>
+            </div>
+        </section>
+
+        <!-- Gift Section -->
+        <section class="section gift" id="gift">
+            <h2 class="section-title" data-aos="fade-up">Wedding Gift</h2>
+            <div class="section-ornament" data-aos="fade-up"></div>
+            <p class="section-desc" data-aos="fade-up">Your presence is the greatest gift. However, if you wish to give
+                a gift, we have provided the following options:</p>
+
+            <div class="gift-container">
+                <div class="gift-card" data-aos="fade-up">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Bank_Central_Asia.svg" alt="BCA"
+                        class="bank-logo">
+                    <p class="bank-name">Bank BCA</p>
+                    <p class="account-name">Muhammad Rofi Maulana</p>
+                    <div class="account-number">
+                        <span>1234567890</span>
+                        <button class="btn-copy" onclick="copyToClipboard('1234567890', this)">
+                            <i class='bx bx-copy'></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="gift-card" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/a/ad/Bank_Mandiri_logo_2016.svg"
+                        alt="Mandiri" class="bank-logo">
+                    <p class="bank-name">Bank Mandiri</p>
+                    <p class="account-name">Arsya Dwi Pratama</p>
+                    <div class="account-number">
+                        <span>0987654321</span>
+                        <button class="btn-copy" onclick="copyToClipboard('0987654321', this)">
+                            <i class='bx bx-copy'></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RSVP Section -->
+        <section class="section rsvp" id="rsvp">
+            <h2 class="section-title" data-aos="fade-up">RSVP</h2>
+            <div class="section-ornament" data-aos="fade-up"></div>
+
+            <form class="rsvp-form" id="rsvp-form" data-aos="fade-up">
+                <div class="form-group">
+                    <label>Your Name</label>
+                    <input type="text" id="rsvp-name" placeholder="Enter your name" required>
+                </div>
+                <div class="form-group">
+                    <label>Will you attend?</label>
+                    <select id="rsvp-attendance" required>
+                        <option value="">Select</option>
+                        <option value="yes">Yes, I will attend</option>
+                        <option value="no">Sorry, I can't make it</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Number of guests</label>
+                    <select id="rsvp-guests">
+                        <option value="1">1 Person</option>
+                        <option value="2">2 People</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-submit">
+                    <i class='bx bx-send'></i> Submit RSVP
+                </button>
+            </form>
+        </section>
+
+        <!-- Wishes Section (with Firebase) -->
+        <section class="section wishes" id="wishes">
+            <h2 class="section-title" data-aos="fade-up">Wishes & Prayers</h2>
+            <div class="section-ornament" data-aos="fade-up"></div>
+
+            <form class="wish-form" id="wish-form" data-aos="fade-up">
+                <div class="form-group">
+                    <label>Your Name</label>
+                    <input type="text" id="wish-name" placeholder="Your name" required>
+                </div>
+                <div class="form-group">
+                    <label>Your Message</label>
+                    <textarea id="wish-message" placeholder="Write your wishes and prayers..." rows="4"
+                        required></textarea>
+                </div>
+                <button type="submit" class="btn-submit">
+                    <i class='bx bx-heart'></i> Send Wishes
+                </button>
+            </form>
+
+            <!-- Wishes List (loaded from database) -->
+            <div class="wishes-list" id="wishes-list">
+                <div class="loading-wishes">
+                    <i class='bx bx-loader-alt bx-spin'></i> Loading wishes...
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content" data-aos="fade-up">
+                <p class="footer-thanks">Thank You</p>
+                <h2 class="footer-names">Rofi & Arsya</h2>
+                <p class="footer-message">We are so grateful for your love and support. Your presence means the world to
+                    us.</p>
+                <div class="footer-hearts">♥ ♥ ♥</div>
+                <p class="footer-credit">Made with love</p>
+            </div>
+        </footer>
+
+        <!-- Bottom Navigation -->
+        <nav class="bottom-nav" id="bottom-nav">
+            <a href="#home" class="nav-item active">
+                <i class='bx bx-home-heart'></i>
+                <span>Home</span>
+            </a>
+            <a href="#couple" class="nav-item">
+                <i class='bx bx-heart'></i>
+                <span>Couple</span>
+            </a>
+            <a href="#event" class="nav-item">
+                <i class='bx bx-calendar-heart'></i>
+                <span>Event</span>
+            </a>
+            <a href="#gallery" class="nav-item">
+                <i class='bx bx-images'></i>
+                <span>Gallery</span>
+            </a>
+            <a href="#wishes" class="nav-item">
+                <i class='bx bx-message-rounded-dots'></i>
+                <span>Wishes</span>
+            </a>
+        </nav>
+    </main>
+
+    <!-- Music Toggle -->
+    <button class="music-toggle" id="music-toggle">
+        <i class='bx bx-volume-mute' id="music-icon"></i>
+    </button>
+    <audio id="bg-music" loop>
+        <source src="assets/wedding-music.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-database-compat.js"></script>
+
+    <!-- AOS Animation -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Custom Script -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
